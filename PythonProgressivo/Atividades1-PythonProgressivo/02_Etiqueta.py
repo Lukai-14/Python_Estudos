@@ -1,0 +1,1 @@
+print("Fulano de Tal\nRua Exemplo, 123 - Bairro Centro\nCEP: 00000-000 | Tel: (00) 90000-0000")
